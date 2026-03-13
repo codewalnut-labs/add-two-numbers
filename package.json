@@ -1,0 +1,18 @@
+{
+  "name": "@codewalnut-labs/add-two-numbers",
+  "version": "1.0.0",
+  "description": "A private package to add two numbers",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/codewalnut-labs/example_private_npm_package.git"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "author": "",
+  "license": "ISC"
+}
